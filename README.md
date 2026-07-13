@@ -1,6 +1,6 @@
 # SetupTech Store SPA
 
-Aplicación SPA creada con React y Vite para la Unidad 3 de Programación Front End.
+Aplicación SPA creada con React y Vite para la asignatura de Programación Front End.
 
 ## Comandos
 
